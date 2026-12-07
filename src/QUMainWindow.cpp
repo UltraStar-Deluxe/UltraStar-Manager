@@ -969,7 +969,7 @@ void QUMainWindow::saveLog() {
 
 		logSrv->add(QString(tr("The log file was saved to: \"%1\"")).arg(filePath), QU::Saving);
 	} else
-		logSrv->add(QString(tr("The log file COULD NOT be saved.")).arg(filePath), QU::Warning);
+		logSrv->add(QString(tr("The log file COULD NOT be saved.")), QU::Warning);
 }
 
 void QUMainWindow::clearLog() {
