@@ -270,7 +270,7 @@ void QUMainWindow::initWindow() {
 	addDockWidget(Qt::RightDockWidgetArea, playlistDock);
 	addDockWidget(Qt::RightDockWidgetArea, mediaPlayerDock);
 
-	addDockWidget(Qt::RightDockWidgetArea, eventsDock); eventsDock->setFloating(true); eventsDock->hide();
+	addDockWidget(Qt::RightDockWidgetArea, eventsDock); eventsDock->hide(); eventsDock->setFloating(true);
 
 	tabifyDockWidget(previewDock, detailsDock);
 	tabifyDockWidget(detailsDock, webInfoDock);
